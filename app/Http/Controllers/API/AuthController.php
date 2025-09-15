@@ -59,7 +59,7 @@ public function login(Request $request)
 
         return response()->json([
             "status" => 1,
-            "message" => "User authenticated successfully",
+            "message" => "User authenticated successfully.",
             "data" => $response
         ]);
     }
